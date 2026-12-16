@@ -227,7 +227,9 @@ a.item:hover { background: var(--azulC); color: var(--tinta); }
 .item span:not(.item-tipo) { color: var(--cinza); font-size: .95rem; }
 .item-tipo { align-self: flex-start; font-weight: 800; font-size: .78rem; color: #fff; background: var(--tinta); padding: 2px 10px; border-radius: 999px; }
 .item-video { padding: 12px; }
-.item-video video { width: 100%; height: auto; border-radius: 8px; background: var(--tinta); display: block; }
+.item-video video, .item-video img { width: 100%; height: auto; border-radius: 8px; background: var(--tinta); display: block; }
+a.item-video { gap: 8px; }
+a.item-video img { margin-bottom: 4px; }
 .item-video figcaption { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding: 0 6px 4px; }
 
 /* ---------- limites, equipe, rodapé ---------- */

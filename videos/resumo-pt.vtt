@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.696 --> 00:00:05.599
+CTA: a avaliação de artefatos em que a IA executa antes dos revisores.
+
+00:00:07.164 --> 00:00:11.465
+Na turma de LEAS, a IA executou 11 artefatos em máquinas limpas.
+
+00:00:12.010 --> 00:00:16.658
+No selo Funcional, concordou com o revisor em 12 de 14 pareceres.
+
+00:00:17.207 --> 00:00:19.969
+Dois revisores entre si, em 9 de 13.
+
+00:00:21.528 --> 00:00:25.482
+Em 2026, o processo do SBSeg tinha furos.
+
+00:00:26.027 --> 00:00:29.472
+O artefato entrava cerca de 24 horas depois do aceite,
+
+00:00:29.522 --> 00:00:32.226
+e os pareceres chegavam todos no dia da réplica.
+
+00:00:33.480 --> 00:00:36.890
+A alocação olhava só o tema, não a máquina do revisor.
+
+00:00:37.435 --> 00:00:42.500
+E dos 199 links de artefatos com selo, 14 já não abriam em setembro.
+
+00:00:43.952 --> 00:00:47.158
+O professor pediu um processo novo, com IA no meio,
+
+00:00:47.158 --> 00:00:50.661
+para o Salão de Ferramentas do SBSeg 2027.
+
+00:00:52.020 --> 00:00:54.713
+No CTA, os trabalhos chegam do JEMS,
+
+00:00:54.798 --> 00:00:58.277
+e a IA lê o repositório e o artigo para preencher o formulário.
+
+00:00:58.822 --> 00:01:01.584
+Uma leitura prévia mostra ao autor o que falta.
+
+00:01:02.844 --> 00:01:08.094
+Na rodada 1, a IA executa o artefato numa máquina virtual limpa, até duas vezes.
+
+00:01:08.639 --> 00:01:13.010
+Um escalonador manda cada execução para a menor máquina do laboratório que dá conta.
+
+00:01:14.268 --> 00:01:19.986
+No Delta-XMSS, ela conferiu as três reivindicações em 7 minutos e achou uma diferença:
+
+00:01:19.986 --> 00:01:26.000
+a assinatura levou cerca de 6,9 bilhões de ciclos, não os 5,7 milhões do artigo.
+
+00:01:27.252 --> 00:01:31.785
+Dois revisores avaliam cegos à IA e um ao outro, com um checklist por selo.
+
+00:01:32.330 --> 00:01:35.277
+Depois, a coordenação decide selo por selo.
+
+00:01:36.740 --> 00:01:39.745
+Para testar com gente de fora, a turma virou comitê.
+
+00:01:40.290 --> 00:01:45.597
+Cada um dos 23 alunos recebeu um artigo do SBSeg 2026 para submeter,
+
+00:01:45.730 --> 00:01:48.133
+e pelo menos dois artefatos para avaliar.
+
+00:01:49.388 --> 00:01:53.636
+Chegaram 11 artefatos, 17 pareceres e 20 execuções da IA.
+
+00:01:53.636 --> 00:01:57.045
+Nove autores publicaram versão nova do fork durante a rodada.
+
+00:01:58.292 --> 00:02:01.772
+Nos selos Disponível e Sustentável, todos concordaram.
+
+00:02:02.316 --> 00:02:06.085
+No Reprodutível, a IA concordou com o revisor em 9 de 12,
+
+00:02:06.136 --> 00:02:08.863
+e os revisores entre si, em 9 de 13.
+
+00:02:10.124 --> 00:02:13.789
+A execução típica levou uns 16 minutos e cerca de um dólar.
+
+00:02:14.334 --> 00:02:17.766
+A rodada inteira sairia por uns 35 dólares em preço de API.
+
+00:02:19.584 --> 00:02:21.593
+A turma também achou defeitos.
+
+00:02:22.138 --> 00:02:25.148
+Nove alunos tinham ficado sem artefato para avaliar:
+
+00:02:25.148 --> 00:02:27.782
+agora cada revisor recebe pelo menos dois.
+
+00:02:28.331 --> 00:02:30.907
+E o Reprodutível passou a exigir o Funcional.
+
+00:02:32.160 --> 00:02:35.883
+O limite é o tamanho: 11 artefatos e um só modelo de IA.
+
+00:02:36.659 --> 00:02:41.145
+O próximo passo é o Salão de Ferramentas do SBSeg 2027.
+
+00:02:42.408 --> 00:02:47.080
+Projeto de Cristhian Kapelinski e Beatriz Machado, com o professor Diego Kreutz.
+
+00:02:47.624 --> 00:02:49.263
+O CTA já está no ar.
